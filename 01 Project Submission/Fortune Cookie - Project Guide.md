@@ -4,7 +4,7 @@ Fortune Cookie is the rebuild of MING: a daily fortune from your Four Pillars bi
 
 ## Try it
 
-- **Website:** https://junieling25-smrt.github.io/fortune-cookie/. GitHub Pages rebuilds it from https://github.com/junieling25-smrt/fortune-cookie on every push. Here the calendar reminder and image download work directly.
+- **Website:** https://www.fortunecookie.space/ (hosted on Vercel). A copy also runs at https://junieling25-smrt.github.io/fortune-cookie/. Both rebuild from https://github.com/junieling25-smrt/fortune-cookie on every push. Here the calendar reminder and image download work directly.
 - **Live prototype:** https://claude.ai/artifact/CL1YomkHA1tfgFC8QJK6cT. It's currently shared as "anyone with the link" and can be changed from the page's Share menu. Inside this viewer, "Download image" asks for a quick confirmation. The calendar reminder only works from the full site or the offline file.
 - **Offline, no install:** double-click `04 Source Code/Fortune Cookie Prototype (single file).html`. It's one self-contained file; an internet connection is only needed for the fonts.
 - **From source:**

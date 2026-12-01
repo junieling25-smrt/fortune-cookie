@@ -2,7 +2,7 @@
 
 A daily fortune from your Four Pillars birth chart, in plain English. It is the rebuild of MING.
 
-- **Try it:** https://junieling25-smrt.github.io/fortune-cookie/ (rebuilt from this repo on every push), or double-click `04 Source Code/Fortune Cookie Prototype (single file).html`
+- **Try it:** https://www.fortunecookie.space/ (Vercel, rebuilt from this repo on every push; also at https://junieling25-smrt.github.io/fortune-cookie/), or double-click `04 Source Code/Fortune Cookie Prototype (single file).html`
 - **Start here:** `01 Project Submission/Fortune Cookie - Project Guide.md`
 
 | Folder | Contents |
